@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:30:10.506Z",
+  "generatedAt": "2026-12-06T21:53:12.655Z",
   "ok": true,
   "errors": [],
   "USD": {
@@ -7,13 +7,13 @@
       "buy": 53.87,
       "sell": 53.97,
       "source": "https://www.banquemisr.com/Home/CAPITAL%20MARKETS/Exchange%20rates%20and%20currencies?sc_lang=ar-EG",
-      "fetchedAt": "2026-12-06T13:30:07.112Z"
+      "fetchedAt": "2026-12-06T21:53:08.696Z"
     },
     "aib": {
       "buy": 53.87,
       "sell": 53.97,
       "source": "https://banklive.net/en/currency-exchange-rates-in-arab-international-bank-aib",
-      "fetchedAt": "2026-12-06T13:30:09.521Z"
+      "fetchedAt": "2026-12-06T21:53:11.406Z"
     }
   },
   "EUR": {
@@ -21,13 +21,13 @@
       "buy": 58.1311,
       "sell": 58.606,
       "source": "https://www.banquemisr.com/Home/CAPITAL%20MARKETS/Exchange%20rates%20and%20currencies?sc_lang=ar-EG",
-      "fetchedAt": "2026-12-06T13:30:07.112Z"
+      "fetchedAt": "2026-12-06T21:53:08.696Z"
     },
     "aib": {
       "buy": 58.1742,
       "sell": 58.606,
       "source": "https://banklive.net/en/currency-exchange-rates-in-arab-international-bank-aib",
-      "fetchedAt": "2026-12-06T13:30:09.521Z"
+      "fetchedAt": "2026-12-06T21:53:11.406Z"
     }
   }
 }
